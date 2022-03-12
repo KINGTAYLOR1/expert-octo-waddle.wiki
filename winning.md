@@ -1,0 +1,1 @@
+Stay positive stay sharp get it in help each other never leave a man behind.
